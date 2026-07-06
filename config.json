@@ -1,0 +1,28 @@
+{
+    "github_username": "naditu",
+    "github_ssh_key": "ghp_zOxdbgYCOc3ObfuT",
+    "semesters": {
+        "Spring2026": {
+            "ce471": {
+                "id": "271743",
+                "github_organization": "Summer-ITU-OOP",
+                "subject": "ACV",
+                "name": "Fall2025-CE471-ACV",
+                "session": "2022-2026",
+                "batch": "BSCE22",
+                "course_instructor": "Dr. Sadia Noureen",
+                "department_name": "Department of Computer and Software Engineering",
+                "course_name": "Applied Computer Vision",
+                "url": "https://classroom.github.com/classrooms/p",
+                "google_sheet_url_theory": "https://E6bjXStVZN5agtWrWE5SAoyec",
+                "google_sheet_url_lab": "httpsbzRjf5M-GnQ/exec"
+            },
+            "status": "incomplete"
+            
+        }
+    },
+    "plagiarism_cut": 40,
+    "functionality_scaled_marks": 5,
+    "plagiarism_moss_userid": "93964",
+    "token_file": "key.txt"
+}

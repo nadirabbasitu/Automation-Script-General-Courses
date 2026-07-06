@@ -1,0 +1,103 @@
+--2025-08-18 19:02:37--  http://moss.stanford.edu/results/8/8033406716744/match21.html
+Resolving moss.stanford.edu (moss.stanford.edu)... 171.64.78.49
+Connecting to moss.stanford.edu (moss.stanford.edu)|171.64.78.49|:80... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 436 [text/html]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21.html’
+
+     0K                                                       100% 37.2M=0s
+
+2025-08-18 19:02:47 (37.2 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21.html’ saved [436/436]
+
+--2025-08-18 19:02:47--  http://moss.stanford.edu/results/8/8033406716744/match21-top.html
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 1718 (1.7K) [text/html]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-top.html’
+
+     0K .                                                     100%  150M=0s
+
+2025-08-18 19:02:47 (150 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-top.html’ saved [1718/1718]
+
+--2025-08-18 19:02:47--  http://moss.stanford.edu/results/8/8033406716744/match21-0.html
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 7071 (6.9K) [text/html]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-0.html’
+
+     0K ......                                                100% 25.3K=0.3s
+
+2025-08-18 19:02:48 (25.3 KB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-0.html’ saved [7071/7071]
+
+--2025-08-18 19:02:48--  http://moss.stanford.edu/results/8/8033406716744/match21-1.html
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 8270 (8.1K) [text/html]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-1.html’
+
+     0K ........                                              100% 14.5K=0.6s
+
+2025-08-18 19:02:49 (14.5 KB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-1.html’ saved [8270/8270]
+
+--2025-08-18 19:02:49--  http://moss.stanford.edu/bitmaps/tm_0_7.gif
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 85 [image/gif]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_7.gif’
+
+     0K                                                       100% 6.29M=0s
+
+2025-08-18 19:02:49 (6.29 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_7.gif’ saved [85/85]
+
+--2025-08-18 19:02:49--  http://moss.stanford.edu/bitmaps/tm_0_6.gif
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 85 [image/gif]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_6.gif’
+
+     0K                                                       100% 6.55M=0s
+
+2025-08-18 19:02:50 (6.55 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_6.gif’ saved [85/85]
+
+--2025-08-18 19:02:50--  http://moss.stanford.edu/bitmaps/tm_0_4.gif
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 85 [image/gif]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_4.gif’
+
+     0K                                                       100% 5.37M=0s
+
+2025-08-18 19:02:50 (5.37 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_4.gif’ saved [85/85]
+
+--2025-08-18 19:02:50--  http://moss.stanford.edu/bitmaps/tm_0_3.gif
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 86 [image/gif]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_3.gif’
+
+     0K                                                       100% 11.2M=0s
+
+2025-08-18 19:02:50 (11.2 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_0_3.gif’ saved [86/86]
+
+--2025-08-18 19:02:50--  http://moss.stanford.edu/bitmaps/tm_1_2.gif
+Reusing existing connection to moss.stanford.edu:80.
+HTTP request sent, awaiting response... 200 OK
+Length: 86 [image/gif]
+Saving to: ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_1_2.gif’
+
+     0K                                                       100% 6.97M=0s
+
+2025-08-18 19:02:51 (6.97 MB/s) - ‘semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/bitmaps/tm_1_2.gif’ saved [86/86]
+
+FINISHED --2025-08-18 19:02:51--
+Total wall clock time: 16s
+Downloaded: 9 files, 18K in 0.8s (21.1 KB/s)
+Converting links in semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21.html... 3.
+3-0
+Converting links in semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-top.html... 14.
+14-0
+Converting links in semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-1.html... 4.
+4-0
+Converting links in semesters/Summer2025/CE101/Labs/Lab14/downloads/moss.stanford.edu/results/8/8033406716744/match21-0.html... 4.
+4-0
+Converted links in 4 files in 0.05 seconds.

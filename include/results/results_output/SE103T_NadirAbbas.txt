@@ -1,0 +1,53 @@
+SE103T NadirAbbas
+
++--------------+------------------------------------+---------+---------+--------+
+| Reg Number   | Name                               |   Marks | Grade   |   Diff |
+|--------------+------------------------------------+---------+---------+--------|
+| BSSE25020    | Mohsin Imtiaz                      |   91.74 | F       | nan    |
+| BSSE25002    | Muhammad Muhammad                  |   88.85 | F       |  -2.89 |
+| BSSE25044    | Abdullah Mehboob                   |   87.09 | F       |  -1.76 |
+| BSSE25051    | Umar Nisar Bajwa                   |   86.8  | F       |  -0.29 |
+| BSSE25041    | Tahoor Assad                       |   86.64 | F       |  -0.16 |
+| BSSE25021    | Abdul Rafay                        |   84.97 | F       |  -1.67 |
+| BSSE25034    | Malik Qadeer                       |   84.83 | F       |  -0.14 |
+| BSSE25009    | Haider Ali                         |   84.52 | F       |  -0.31 |
+| BSSE25045    | Minahil Hammad                     |   84.35 | F       |  -0.17 |
+| BSSE25001    | Esha Nasir                         |   83.91 | F       |  -0.44 |
+| BSSE25042    | Muhammad Raahim Haider             |   83.57 | F       |  -0.34 |
+| BSSE25047    | Abeera Awais                       |   83.16 | F       |  -0.41 |
+| BSSE25004    | Muhammad Danish                    |   82.6  | F       |  -0.56 |
+| BSSE25016    | Muhammad Haseem Butt               |   82.17 | F       |  -0.43 |
+| BSSE25019    | Muhammad Adil Baltistani           |   81.76 | F       |  -0.41 |
+| BSSE25018    | Muhammad Haider                    |   80.87 | F       |  -0.89 |
+| BSSE25028    | Fatima Naeem                       |   80.45 | F       |  -0.42 |
+| BSSE25012    | Ahmad Fawad                        |   79.85 | F       |  -0.6  |
+| BSSE25031    | Rohma Khursheed                    |   78.74 | F       |  -1.11 |
+| BSSE25046    | Harmain Noor                       |   78.09 | F       |  -0.65 |
+| BSSE25036    | Muhammad Hamza Riaz Chaudhry       |   77.69 | F       |  -0.4  |
+| BSSE25017    | Muhammad Umer Farooq               |   76.37 | F       |  -1.32 |
+| BSSE25003    | Muhammad Asadullah Sulehri         |   76.22 | F       |  -0.15 |
+| BSSE25007    | Khawlah Mubashar                   |   75.32 | F       |  -0.9  |
+| BSSE25025    | Nawal Javed                        |   74.83 | F       |  -0.49 |
+| BSSE25035    | Muhammad Aqdas                     |   74.82 | F       |  -0.01 |
+| BSSE25048    | Rida Fatima                        |   74.66 | F       |  -0.16 |
+| BSSE25030    | Alishba Rashid                     |   74.2  | F       |  -0.46 |
+| BSSE25027    | Muhammad Waleed Tahir              |   73.05 | F       |  -1.15 |
+| BSSE25032    | Mavra Nisar                        |   67.6  | F       |  -5.45 |
+| BSSE25005    | Garzeen Qadri                      |   66.83 | F       |  -0.77 |
+| BSSE25040    | Khadija Iram                       |   66.64 | F       |  -0.19 |
+| BSSE25024    | Muhammad Ibrahim Asif Asif Sarfraz |   66.24 | F       |  -0.4  |
+| BSSE25013    | Fatima Saeed                       |   66.15 | F       |  -0.09 |
+| BSSE25053    | Muhammad Taseer Younus             |   64.64 | F       |  -1.51 |
+| BSSE25022    | Khairia Batool                     |   63.86 | F       |  -0.78 |
+| BSSE25033    | Muhammad Hammad Bin Abbas          |   63.8  | F       |  -0.06 |
+| BSSE25023    | Maryam Mehmood                     |   63.38 | F       |  -0.42 |
+| BSSE25029    | Muhammad Abu Bakar                 |   61.39 | F       |  -1.99 |
+| BSSE25014    | Abdul Raheem Usman                 |   59.47 | F       |  -1.92 |
+| BSSE25026    | Abdullah Tahir                     |   59.38 | F       |  -0.09 |
+| BSSE25008    | Irfa Khurram                       |   59.1  | F       |  -0.28 |
+| BSSE25038    | Syeda Emman Fatima                 |   58.47 | F       |  -0.63 |
+| BSSE25052    | Muhammad Rayyan Saeed              |   55.17 | F       |  -3.3  |
+| BSSE25054    | Sabrina Abrar Khan                 |   48.31 | F       |  -6.86 |
+| BSSE25039    | Iqra Mahmood                       |   43.18 | F       |  -5.13 |
+| BSSE25043    | Abubakar Shahid                    |   24.74 | F       | -18.44 |
++--------------+------------------------------------+---------+---------+--------+
